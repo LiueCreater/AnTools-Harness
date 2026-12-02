@@ -1,0 +1,37 @@
+{
+  "repo": "LiueCreater/AnTools-Harness",
+  "schema": 1,
+  "note": "按发布顺序排列；code 为 APK 的 versionCode。更新检查只比较 code，与版本名写法（fix/re/rebuild）无关。",
+  "latest": {
+    "name": "v1.0demo11fix2",
+    "code": 34
+  },
+  "releases": [
+    {"name": "v1demo1", "code": 1, "apk": "AnTools Harness_v1demo1_新增骨架.apk", "apkUrl": "https://aka.doubaocdn.com/s/VCWxvejX4Y", "order": 1},
+    {"name": "v1.0demo2", "code": 2, "apk": "AnTools Harness_v1.0demo2_导出位置.apk", "apkUrl": "https://aka.doubaocdn.com/s/luR5AypVEV", "order": 2},
+    {"name": "v1.0demo3", "code": 3, "apk": "AnTools Harness_v1.0demo3_换肤更新.apk", "apkUrl": "https://aka.doubaocdn.com/s/HdxJUK5qt2", "order": 3},
+    {"name": "v1demo3fix1", "code": 4, "apk": "AnTools Harness_v1demo3fix1_三处修复.apk", "apkUrl": "https://aka.doubaocdn.com/s/Ja1cbxUI8M", "order": 4},
+    {"name": "v1.0demo4", "code": 5, "apk": "AnTools Harness_v1.0demo4_整合与排序.apk", "apkUrl": "https://aka.doubaocdn.com/s/avlV306Eyk", "order": 5},
+    {"name": "v1.0demo5", "code": 6, "apk": "AnTools Harness_v1.0demo5_图标与分组.apk", "apkUrl": "https://aka.doubaocdn.com/s/2Rx55EijlM", "order": 6},
+    {"name": "v1.0demo5fix1", "code": 7, "apk": "AnTools Harness_v1.0demo5fix1_三处更新.apk", "apkUrl": "https://aka.doubaocdn.com/s/9zWjEqY1A8", "order": 7},
+    {"name": "v1.0demo5fix2", "code": 9, "apk": "AnTools Harness_v1.0demo5fix2_权限模块.apk", "apkUrl": "https://aka.doubaocdn.com/s/aC2KfXBSmn", "order": 8},
+    {"name": "v1.0demo5fix3", "code": 10, "apk": "AnTools Harness_v1.0demo5fix3_插件管线.apk", "apkUrl": "https://aka.doubaocdn.com/s/Rh4ToQDPOL", "order": 9},
+    {"name": "v1.0demo5fix4", "code": 11, "apk": "AnTools Harness_v1.0demo5fix4_文件接收.apk", "apkUrl": "https://aka.doubaocdn.com/s/tX6h5zB2Mt", "order": 10},
+    {"name": "v1.0demo6", "code": 12, "apk": "AnTools Harness_v1.0demo6_主题渲染.apk", "apkUrl": "https://aka.doubaocdn.com/s/VBCd6HMeZz", "order": 11},
+    {"name": "v1.0demo7", "code": 13, "apk": "AnTools Harness_v1.0demo7_宿主外观.apk", "apkUrl": "https://aka.doubaocdn.com/s/1ZU4yBYhVB", "order": 12},
+    {"name": "v1.0demo7rebuild1", "code": 14, "apk": "AnTools Harness_v1.0demo7rebuild1_壁纸分层.apk", "apkUrl": "https://aka.doubaocdn.com/s/rzbYS8kj8U", "order": 13},
+    {"name": "v1.0demo7rebuild2", "code": 15, "apk": "AnTools Harness_v1.0demo7rebuild2_双壁纸.apk", "apkUrl": "https://aka.doubaocdn.com/s/aXJO2KKf9v", "order": 14},
+    {"name": "v1.0demo7rebuild3", "code": 16, "apk": "AnTools Harness_v1.0demo7rebuild3_双套主题色.apk", "apkUrl": "https://aka.doubaocdn.com/s/SxbZPS9NgD", "order": 15},
+    {"name": "v1.0demo7fix4", "code": 17, "apk": "AnTools Harness_v1.0demo7fix4_分享修复.apk", "apkUrl": "https://aka.doubaocdn.com/s/w7ffAaSmSC", "order": 16},
+    {"name": "v1.0demo8fix1", "code": 19, "apk": "AnTools Harness_v1.0demo8fix1_API修复.apk", "apkUrl": "https://aka.doubaocdn.com/s/GVV2rdwVsm", "order": 17},
+    {"name": "v1.0demo8fix2", "code": 20, "apk": "AnTools Harness_v1.0demo8fix2_自动化中心.apk", "apkUrl": "https://aka.doubaocdn.com/s/alPnS0Yc0t", "order": 18},
+    {"name": "v1.0demo8fix7", "code": 25, "apk": "AnTools Harness_v1.0demo8fix7_多任务.apk", "apkUrl": "https://aka.doubaocdn.com/s/PXHSNiXEre", "order": 19},
+    {"name": "v1.0demo9fix2", "code": 28, "apk": "AnTools Harness_v1.0demo9fix2_弹窗多选.apk", "apkUrl": "https://aka.doubaocdn.com/s/1LMKg0zMBx", "order": 20},
+    {"name": "v1.0demo9fix3", "code": 29, "apk": "AnTools Harness_v1.0demo9fix3_拉起与上限.apk", "apkUrl": "https://aka.doubaocdn.com/s/5yotxklQ1O", "order": 21},
+    {"name": "v1.0demo9fix4", "code": 30, "apk": "AnTools Harness_v1.0demo9fix4_多卷SAF.apk", "apkUrl": "https://aka.doubaocdn.com/s/JBbHkcZ90P", "order": 22},
+    {"name": "v1.0demo10", "code": 31, "apk": "AnTools Harness_v1.0demo10_两层权限.apk", "apkUrl": "https://aka.doubaocdn.com/s/avgmEpciyh", "order": 23},
+    {"name": "v1.0demo11", "code": 32, "apk": "AnTools Harness_v1.0demo11_双上限.apk", "apkUrl": "https://aka.doubaocdn.com/s/8dBHTv8D0m", "order": 24},
+    {"name": "v1.0demo11fix1", "code": 33, "apk": "AnTools Harness_v1.0demo11fix1_三处修复.apk", "apkUrl": "https://aka.doubaocdn.com/s/Sn7sqO4VPE", "order": 25},
+    {"name": "v1.0demo11fix2", "code": 34, "apk": "AnTools Harness_v1.0demo11fix2_检查更新.apk", "apkUrl": "https://aka.doubaocdn.com/s/XHjpDIHErL", "order": 26}
+  ]
+}
