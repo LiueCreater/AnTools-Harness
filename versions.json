@@ -3,8 +3,8 @@
   "schema": 1,
   "note": "按发布顺序排列；code 为 APK 的 versionCode。更新检查只比较 code，与版本名写法（fix/re/rebuild）无关。",
   "latest": {
-    "name": "v1.0demo12",
-    "code": 56
+    "name": "v1.0demo13",
+    "code": 57
   },
   "releases": [
     {"name": "v1demo1", "code": 1, "apk": "AnTools Harness_v1demo1_新增骨架.apk", "apkUrl": "https://aka.doubaocdn.com/s/VCWxvejX4Y", "order": 1},
@@ -42,6 +42,7 @@
     {"name": "v1.0demo11fix18", "code": 50, "apk": "AnTools Harness_v1.0demo11fix18_规范导出.apk", "apkUrl": "https://aka.doubaocdn.com/s/TVyxWZGvJh", "order": 33},
     {"name": "v1.0demo11fix20", "code": 52, "apk": "AnTools Harness_v1.0demo11fix20_播放依赖.apk", "apkUrl": "https://aka.doubaocdn.com/s/VhsHS1bYtX", "order": 34},
     {"name": "v1.0demo11fix23", "code": 55, "apk": "AnTools Harness_v1.0demo11fix23_音频转码.apk", "apkUrl": "https://aka.doubaocdn.com/s/zj4UOUyUei", "order": 35},
-    {"name": "v1.0demo12", "code": 56, "apk": "AnTools Harness_v1.0demo12_并发排队.apk", "apkUrl": "https://aka.doubaocdn.com/s/3U2exLMTVb", "order": 36}
+    {"name": "v1.0demo12", "code": 56, "apk": "AnTools Harness_v1.0demo12_并发排队.apk", "apkUrl": "https://aka.doubaocdn.com/s/3U2exLMTVb", "order": 36},
+    {"name": "v1.0demo13", "code": 57, "apk": "AnTools Harness_v1.0demo13_视频编码.apk", "apkUrl": "https://aka.doubaocdn.com/s/nY4oaehC4Z", "order": 37}
   ]
 }
